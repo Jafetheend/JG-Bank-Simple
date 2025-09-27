@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Transactions</title>
+    <link rel="stylesheet" href="user-transactions.css" />
+    <script src="user-info.js" defer></script>
+    <script src="user-transactions.js" defer></script>
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <div class="logo">J.G Bank</div>
+
+      <div class="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="user-deposit.html">Deposit</a></li>
+          <li><a href="user-withdraw.html">Withdraw</a></li>
+          <li><a href="user-transactions.html">Transactions</a></li>
+        </ul>
+      </div>
+
+      <button class="sign-out-button">Sign Out</button>
+    </nav>
+
+    <div class="Balance-Area">
+      <div class="Balance-total-text">
+        <p class="total-balance">Balance:</p>
+        <p class="js-total-balance total-balance"></p>
+      </div>
+      <div class="js-transaction-list transaction-list"></div>
+    </div>
+  </body>
+</html>

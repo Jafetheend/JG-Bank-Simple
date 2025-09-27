@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Deposit</title>
+    <link rel="stylesheet" href="user-deposit.css" />
+    <script src="user-info.js" defer></script>
+    <script src="user-deposit.js" defer></script>
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <div class="logo">J.G Bank</div>
+
+      <div class="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="user-deposit.html">Deposit</a></li>
+          <li><a href="user-withdraw.html">Withdraw</a></li>
+          <li><a href="user-transactions.html">Transactions</a></li>
+        </ul>
+      </div>
+
+      <button class="sign-out-button">Sign Out</button>
+    </nav>
+
+    <div class="Balance-Area">
+      <div class="Balance-total-text">
+        <p class="total-balance-text">Balance:</p>
+        <p class="js-total-balance"></p>
+      </div>
+      <div class="text-input-button">
+        <input
+          placeholder="Enter Amount to Deposit"
+          class="js-deposit-amount deposit-amount"
+          onkeydown="handledepositkeydown(event)"
+        />
+        <button class="deposit-button" onclick="balancedeposit();">
+          Deposit
+        </button>
+      </div>
+      <p id="message"></p>
+    </div>
+  </body>
+</html>

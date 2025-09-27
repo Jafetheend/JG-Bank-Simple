@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Home</title>
+    <link rel="stylesheet" href="user-home.css" />
+    <script src="user-info.js" defer></script>
+    <script src="user-home.js" defer></script>
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <div class="logo">J.G Bank</div>
+      <div class="nav-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="user-deposit.html">Deposit</a></li>
+          <li><a href="user-withdraw.html">Withdraw</a></li>
+          <li><a href="user-transactions.html">Transactions</a></li>
+        </ul>
+      </div>
+      <button class="sign-out-button">Sign Out</button>
+    </nav>
+
+    <div class="Balance-Area">
+      <div class="Bank-account">Bank Account</div>
+      <div class="Balance-total-buttons">
+        <div class="Bank-account-balance">
+          <p class="js-total-balance total-balance"></p>
+          <p class="total-balance-text">Available Balance</p>
+        </div>
+        <div class="deposit-withdraw-buttons">
+          <button class="deposit-button">
+            <a href="user-deposit.html">Deposit</a>
+          </button>
+          <button class="withdraw-button">
+            <a href="user-withdraw.html">Withdraw</a>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="user-transaction">
+      <div class="Recent-transaction">Recent Transactions</div>
+      <div class="js-transaction-list-2 transaction-list"></div>
+      <button class="all-transaction-button">
+        <a href="user-transactions.html">See All Transactions</a>
+      </button>
+    </div>
+  </body>
+</html>
